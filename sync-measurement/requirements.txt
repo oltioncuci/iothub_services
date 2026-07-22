@@ -1,0 +1,7 @@
+aiokafka==0.11.*
+psycopg[binary,pool]==3.2.*
+python-dateutil==2.9.*
+prometheus-client==0.21.*
+aiohttp==3.10.*
+python-snappy
+python-dotenv

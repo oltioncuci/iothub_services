@@ -1,0 +1,26 @@
+{
+  "device_profile_mapping": {
+    "FleximodoParking": "IOTHUB_PARKING",
+    "SensoneoWaste": "IOTHUB_WASTE",
+    "SenseCap": "IOTHUB_WEATHER",
+    "Dragino Flow": "IOTHUB_WATERFLOW",
+    "ManHole": "IOTHUB_MANHOLE",
+    "RoomSensor": "IOTHUB_AIR_QUALITY",
+    "AirQuality": "IOTHUB_AIR_QUALITY",
+    "AirQualityWithCO2": "IOTHUB_AIR_QUALITY",
+    "AirQualityWithoutPm": "IOTHUB_AIR_QUALITY",
+    "Netvox": "IOTHUB_SOUND",
+    "PolysenseSound": "IOTHUB_SOUND",
+    "IoTSenseSound": "IOTHUB_SOUND",
+
+    "Dragino Soil Moisture & EC": "IOTHUB_AGRO",
+    "Leaf Moisture Sensor": "IOTHUB_AGRO",
+    "Netvox NPK sensor": "IOTHUB_AGRO",
+    "Sensecap 8in1": "IOTHUB_AGRO",
+    "SenseCap 8in1": "IOTHUB_AGRO",
+    "SenseCap Agro Features": "IOTHUB_AGRO",
+    "Sensecap pH": "IOTHUB_AGRO"
+  },
+  "sensor_group_mapping": {
+  }
+}

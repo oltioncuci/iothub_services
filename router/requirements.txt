@@ -1,0 +1,6 @@
+aiokafka==0.11.*
+pydantic==2.*
+prometheus-client==0.21.*
+aiohttp==3.10.*
+python-snappy
+python-dotenv
